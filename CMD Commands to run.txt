@@ -1,0 +1,17 @@
+rmdir /s /q faiss_store
+
+
+.venv\Scripts\python app.py
+
+
+
+.venv\Scripts\python app.py
+
+
+
+cd /d "C:\Users\Aman Sharma\RAG-Project"
+
+
+.venv\Scripts\python -m streamlit run streamlit_app.py
+
+
